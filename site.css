@@ -109,6 +109,27 @@ main { max-width: 1240px; margin: 0 auto; padding: 40px 32px 120px; }
 .video-placeholder:hover .play { transform: scale(1.08); }
 .vlog p.small { margin: 14px 0 0; }
 
+/* ---------- community (about tab) ---------- */
+.community { margin-top: 120px; }
+.community-head { max-width: 620px; }
+.script-lg { margin: 0; font-family: var(--serif-display); font-weight: 400; font-size: clamp(40px, 5vw, 64px); line-height: 1.05; }
+.community-head p { margin: 16px 0 0; font-size: 20px; color: #4a4248; }
+.causes { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.cause { padding: 28px; background: var(--tint-1); border-radius: 4px; }
+.cause:nth-child(2) { background: var(--tint-2); margin-top: 40px; }
+.cause:nth-child(3) { background: var(--tint-3); }
+.cause:nth-child(4) { background: var(--tint-2); margin-top: 40px; }
+.cause-role { margin: 0; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.cause h3 { margin: 8px 0 10px; font-family: var(--serif-display); font-weight: 400; font-size: 30px; line-height: 1.1; }
+.cause p { margin: 0; font-size: 17px; }
+.cause .links a { background: #fff; border-color: transparent; }
+
+.badge {
+  display: inline-block; margin: 0 0 16px; padding: 6px 14px;
+  border: 1px dashed var(--accent); border-radius: 999px;
+  font-size: 14px; color: var(--accent);
+}
+
 /* ---------- film ---------- */
 .panel-head { display: flex; flex-wrap: wrap; gap: 16px 48px; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; }
 .places { margin: 0; max-width: 460px; color: #4a4248; }
@@ -175,6 +196,7 @@ summary:hover .what { color: var(--accent); }
   .about-text { margin-left: 0; }
   .lede { margin-left: 0; }
   .c2 { margin-top: 0; }
+  .cause:nth-child(2n) { margin-top: 0; }
   .what { font-size: 22px; }
   .when { display: none; }
   .detail { padding-left: 0; }

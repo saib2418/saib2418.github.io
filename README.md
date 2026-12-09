@@ -25,7 +25,7 @@ In `index.html`, search for the words you want to change and type over them. Any
 - `[your email]` (appears twice in the footer line)
 - `[city], [country]` on the film tab
 - `[dates]` for Red Bull on the experience tab
-- the YouTube and Goodreads links near the top (`https://www.youtube.com/`, `https://www.goodreads.com/`)
+- the YouTube links (`https://www.youtube.com/`) in the header and next to the vlog
 
 ## Add an experience item
 In `index.html`, find the `EXPERIENCE` section, copy one whole `<details> … </details>` block, paste it where you want it, and edit the words. To give it a logo, upload a square image to `logos/` and point `src="logos/your-file.png"` at it.
