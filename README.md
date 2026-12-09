@@ -22,9 +22,7 @@ Tip: keep each photo under ~1 MB. On a Mac, Preview → Tools → Adjust Size �
 
 ## Change text or links
 In `index.html`, search for the words you want to change and type over them. Anything in `[brackets]` is still a placeholder:
-- `[your email]` (appears twice in the footer line)
 - `[city], [country]` on the film tab
-- `[dates]` for Red Bull on the experience tab
 - the YouTube links (`https://www.youtube.com/`) in the header and next to the vlog
 
 ## Add an experience item
