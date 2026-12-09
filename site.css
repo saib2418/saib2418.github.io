@@ -145,13 +145,9 @@ main { max-width: 1240px; margin: 0 auto; padding: 40px 32px 120px; }
 }
 
 /* ---------- film ---------- */
-.panel-head { display: flex; flex-wrap: wrap; gap: 16px 48px; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; }
-.places { margin: 0; max-width: 460px; color: #4a4248; }
-.label { font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-right: 8px; }
-.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 8px; }
-.gallery .tile { aspect-ratio: 4 / 5; }
-.gallery .tile:nth-child(3n + 2) { background: var(--tint-2); }
-.gallery .tile:nth-child(3n) { background: var(--tint-3); }
+.film-title { margin-bottom: 40px; }
+.gallery { columns: 3 300px; column-gap: 10px; }
+.gallery img { width: 100%; height: auto; margin: 0 0 10px; break-inside: avoid; background: var(--tint-1); }
 
 /* ---------- crafts ---------- */
 .crafts { margin-top: 56px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
