@@ -88,13 +88,13 @@ main { max-width: 1240px; margin: 0 auto; padding: 40px 32px 120px; }
 .tile img { position: relative; width: 100%; height: 100%; object-fit: cover; }
 
 /* ---------- about ---------- */
-.about-photos { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
-.portrait { flex: 0 1 380px; margin-left: 12%; aspect-ratio: 4 / 5; }
-.candid { flex: 0 1 200px; margin-left: auto; aspect-ratio: 3 / 5; background: var(--tint-2); }
-.about-text { max-width: 520px; margin: 56px 0 0 24%; font-size: 21px; }
+.about-intro { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center; }
+.portrait { flex: 0 1 440px; aspect-ratio: 4 / 5; }
+.about-text { flex: 1 1 340px; max-width: 560px; font-size: 21px; }
 .about-text p { margin: 0 0 20px; }
+.about-text p:last-child { margin-bottom: 0; }
 
-.vlog { margin: 96px 0 0 auto; max-width: 900px; }
+.vlog { margin-top: 120px; }
 .vlog-head { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline; margin-bottom: 16px; }
 .vlog-head a { font-size: 16px; padding: 10px 0; }
 .video { position: relative; aspect-ratio: 16 / 9; background: var(--tint-1); }
@@ -192,8 +192,7 @@ summary:hover .what { color: var(--accent); }
 
 /* ---------- phones ---------- */
 @media (max-width: 700px) {
-  .portrait, .c1 { margin-left: 0; }
-  .about-text { margin-left: 0; }
+  .c1 { margin-left: 0; }
   .lede { margin-left: 0; }
   .c2 { margin-top: 0; }
   .cause:nth-child(2n) { margin-top: 0; }
