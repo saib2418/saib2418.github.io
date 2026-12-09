@@ -1,82 +1,139 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>saibharathula</title>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
-    />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <noscript
-      ><link rel="stylesheet" href="assets/css/noscript.css"
-    /></noscript>
-  </head>
-  <body class="is-preload">
-    <div id="wrapper">
-      <div id="bg"></div>
-      <div id="overlay"></div>
-      <div id="main">
-        <!-- Header -->
-        <header id="header">
-          <h1>Sai Bharathula</h1>
-          <p>
-            Creative Developer &nbsp;&bull;&nbsp; Designer &nbsp;&bull;&nbsp;
-            Student
-          </p>
-          <nav>
-            <ul>
-              <li>
-                <a
-                  href="https://www.linkedin.com/in/saib2418/"
-                  target="blank"
-                  class="icon brands fa-linkedin"
-                  ><span class="label">LinkedIn</span></a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://github.com/saib2418"
-                  target="blank"
-                  class="icon brands fa-github"
-                  ><span class="label">Github</span></a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://saib2418.medium.com/"
-                  targe="blank"
-                  class="icon brands fa-brands fa-medium"
-                  ><span class="label">Medium</span></a
-                >
-              </li>
-              <li>
-                <a href="#" class="icon solid fa-envelope"
-                  ><span class="label">Email</span></a
-                >
-              </li>
-            </ul>
-          </nav>
-          <button
-            onclick="window.location.href = 'experience.html';"
-            class="button-34"
-            role="button"
-          >
-            enter
-          </button>
-        </header>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>sai bharathula</title>
+  <meta name="description" content="Sai Bharathula: product person in Los Angeles. Vlogs, film photography, crafts and work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css" />
+  <script src="site.js" defer></script>
+</head>
+<body>
+
+  <!--
+    HOW TO EDIT THIS SITE
+    - Photos: drop files into the photos/ folder using the exact names below
+      (e.g. photos/film/01.jpg). Until a photo exists, a soft tile shows instead.
+    - Featured vlog: paste the YouTube video ID into data-youtube-id below
+      (the part after "v=" in a YouTube link, e.g. dQw4w9WgXcQ).
+    - Anything in [brackets] is a placeholder to replace.
+  -->
+
+  <header class="site-header">
+    <nav class="tabs" aria-label="Sections">
+      <a href="#about" data-tab="about">about</a>
+      <a href="#film" data-tab="film">film</a>
+      <a href="#crafts" data-tab="crafts">crafts</a>
+      <a href="#work" data-tab="work">work</a>
+    </nav>
+    <a class="wordmark" href="#about">sai</a>
+    <nav class="socials" aria-label="Find me elsewhere">
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener">youtube</a>
+      <a href="https://letterboxd.com/sighb/" target="_blank" rel="noopener">letterboxd</a>
+      <a href="https://www.goodreads.com/" target="_blank" rel="noopener">goodreads</a>
+      <a href="https://www.linkedin.com/in/saib2418/" target="_blank" rel="noopener">linkedin</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ABOUT -->
+    <section id="about" class="panel" data-panel="about">
+      <h1 class="title">hi, i'm sai.</h1>
+
+      <div class="about-photos">
+        <div class="tile portrait" data-label="Photo of you"><img src="photos/me.jpg" alt="Sai" /></div>
+        <div class="tile candid" data-label="Candid photo"><img src="photos/me-candid.jpg" alt="Sai, candid" /></div>
       </div>
-    </div>
-    <script>
-      window.onload = function () {
-        document.body.classList.remove("is-preload");
-      };
-      window.ontouchmove = function () {
-        return false;
-      };
-      window.onorientationchange = function () {
-        document.body.scrollTop = 0;
-      };
-    </script>
-  </body>
+
+      <div class="about-text">
+        <p>I'm a product person in Los Angeles who's passionate about building community and bringing people and ideas together in a <em>creative</em> way.</p>
+        <p>Outside of work I make mini vlogs, shoot on film while traveling, write to pen pals and stitch. I'm usually at the movies or halfway through a book.</p>
+        <p class="muted"><em>find me on <a href="https://letterboxd.com/sighb/" target="_blank" rel="noopener">letterboxd</a> and <a href="https://www.goodreads.com/" target="_blank" rel="noopener">goodreads</a></em></p>
+      </div>
+
+      <div class="vlog reveal">
+        <div class="vlog-head">
+          <p class="script">latest vlog</p>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener">more on youtube ↗</a>
+        </div>
+        <!-- Paste your video ID between the quotes: data-youtube-id="VIDEO_ID" -->
+        <div class="video" data-youtube-id="">
+          <a class="video-placeholder" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="Watch on YouTube">
+            <span class="play" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>
+          </a>
+        </div>
+        <p class="muted small">[video title] · little snapshots of everyday life, edited way too late at night</p>
+      </div>
+    </section>
+
+    <!-- FILM -->
+    <section id="film" class="panel" data-panel="film" hidden>
+      <div class="panel-head">
+        <h1 class="title">on film.</h1>
+        <p class="places"><span class="label">places i've been</span> [city], [city], [country], [city], [country], [city]</p>
+      </div>
+      <!-- Add or remove photos freely. Name them 01.jpg, 02.jpg ... in photos/film/ -->
+      <div class="gallery">
+        <div class="tile reveal"><img src="photos/film/01.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/02.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/03.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/04.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/05.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/06.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/07.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/08.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/09.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/10.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/11.jpg" alt="" loading="lazy" /></div>
+        <div class="tile reveal"><img src="photos/film/12.jpg" alt="" loading="lazy" /></div>
+      </div>
+    </section>
+
+    <!-- CRAFTS -->
+    <section id="crafts" class="panel" data-panel="crafts" hidden>
+      <h1 class="title">getting <em>crafty.</em></h1>
+      <p class="lede">Lately I've been trading screens for paper and thread. Pen palling and stitching are my favorite ways to slow down.</p>
+      <div class="crafts">
+        <div class="tile c1 reveal" data-label="Pen pal letter"><img src="photos/crafts/pen-pal.jpg" alt="A pen pal letter" loading="lazy" /></div>
+        <div class="tile c2 reveal" data-label="Stitching sample"><img src="photos/crafts/stitching.jpg" alt="A stitching piece" loading="lazy" /></div>
+        <div class="tile c3 reveal" data-label="Another craft"><img src="photos/crafts/other.jpg" alt="A craft project" loading="lazy" /></div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="panel" data-panel="work" hidden>
+      <h1 class="title">work.</h1>
+      <p class="lede">I live where product and engineering meet. I like owning a problem end to end, from talking to users to shipping the thing.</p>
+      <div class="jobs">
+        <div class="job">
+          <p class="when">2024 – now</p>
+          <div><h2>Age Bold, product engineer</h2><p>Owned onboarding for a GLP-1 telehealth line: an AI chat onboarding flow, landing page A/B tests, and a 65+ dashboard. Built an LLM-based feedback triage system.</p></div>
+        </div>
+        <div class="job">
+          <p class="when">before that</p>
+          <div><h2>Red Bull, product manager</h2><p>Took Batalla from zero to one and ran the Super Streaks experiment. Started the Women in Tech ERG, connecting engineers in Austria and the US.</p></div>
+        </div>
+        <div class="job">
+          <p class="when">where it started</p>
+          <div><h2>DocuSign + Freshworks, SWE intern</h2><p>B.S. in Computer Science from San José State, where I founded a Girls Who Code chapter and a women in tech podcast.</p></div>
+        </div>
+        <div class="job">
+          <p class="when">also</p>
+          <p>Board member at Poetry Peace LA, PM for a Develop for Good shelter project, and I built a site for a local tattoo shop.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="script">with love, from la.</p>
+    <a href="mailto:[your email]">[your email]</a>
+  </footer>
+
+</body>
 </html>
