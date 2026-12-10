@@ -89,7 +89,14 @@ main { max-width: 1240px; margin: 0 auto; padding: 40px 32px 120px; }
 
 /* ---------- about ---------- */
 .about-intro { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center; }
-.portrait { flex: 0 1 440px; aspect-ratio: 3 / 4; }
+.portrait-wrap { position: relative; flex: 0 1 440px; }
+.portrait { width: 100%; aspect-ratio: 3 / 4; }
+.doodle {
+  position: absolute; left: 0; top: 0; margin-top: -20.5%;
+  width: 127.3%; height: auto; overflow: visible; pointer-events: none;
+}
+.doodle path { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.doodle text { font-family: "Caveat", "Comic Sans MS", cursive; font-size: 30px; fill: var(--ink); transform: rotate(-6deg); transform-box: fill-box; }
 .about-text { flex: 1 1 340px; max-width: 560px; font-size: 21px; }
 .about-text p { margin: 0 0 20px; }
 .about-text p:last-child { margin-bottom: 0; }
@@ -202,6 +209,10 @@ summary:hover .what { color: var(--accent); }
 .reveal.in { opacity: 1; transform: none; }
 
 /* ---------- phones ---------- */
+@media (max-width: 900px) {
+  .doodle { display: none; }
+}
+
 @media (max-width: 700px) {
   .c1 { margin-left: 0; }
   .lede { margin-left: 0; }
