@@ -89,7 +89,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 40px 32px 120px; }
 
 /* ---------- about ---------- */
 .about-intro { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center; }
-.portrait { flex: 0 1 440px; aspect-ratio: 4 / 5; }
+.portrait { flex: 0 1 440px; aspect-ratio: 3 / 4; }
 .about-text { flex: 1 1 340px; max-width: 560px; font-size: 21px; }
 .about-text p { margin: 0 0 20px; }
 .about-text p:last-child { margin-bottom: 0; }
